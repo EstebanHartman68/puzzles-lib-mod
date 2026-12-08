@@ -1,6 +1,6 @@
 ![Puzzles Lib](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Puzzles Lib v3.5.2 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Puzzles Lib v3.5.2 (`https://theabctribe.com/r/puzzles-lib-mod`)**](https://theabctribe.com/r/puzzles-lib-mod)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -92,3 +92,8 @@ puzzles-lib-mod/
 ## Category Tags & Keywords
 
 `puzzles lib` · `puzzles lib mod` · `puzzles lib v3.5.2` · `puzzles lib windows 11` · `puzzles lib x64` · `puzzles lib download` · `puzzles lib github` · `puzzles lib 2026` · `puzzles lib portable` · `puzzles lib setup` · `puzzles lib config` · `puzzles lib release`
+
+
+---
+### Search Queries & Indexed Tags
+`puzzles lib cheat` · `puzzles lib cheats` · `puzzles lib trainer` · `puzzles lib hack` · `puzzles lib esp` · `puzzles lib aimbot` · `puzzles lib wallhack` · `puzzles lib mod menu` · `puzzles lib mod` · `puzzles lib script` · `puzzles lib free download` · `puzzles lib 2026`
